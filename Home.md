@@ -8,5 +8,5 @@ Client Only:
 4. Go to resource packs options and enable the pack
 
 Server:
-1. Go to [https://github.com/CaptainAngle/therailwayproject_resources/releases/latest](https://github.com/CaptainAngle/therailwayproject_resources/releases/latest) and ++copy the link++ for v1.X.X.zip
+1. Go to [https://github.com/CaptainAngle/therailwayproject_resources/releases/latest](https://github.com/CaptainAngle/therailwayproject_resources/releases/latest) and _copy the link_ for v1.X.X.zip
 
